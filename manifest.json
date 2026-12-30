@@ -1,0 +1,14 @@
+{
+  "name": "WordTagging",
+  "short_name": "WordTagging",
+  "description": "Review words in titles and export your labels to CSV.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fc",
+  "theme_color": "#f6f7fc",
+  "icons": [
+    { "src": "icons/tag-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/tag-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
